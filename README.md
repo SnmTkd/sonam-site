@@ -1,1 +1,23 @@
-# sonam-site
+# Sonam Choden: personal site
+
+Plain HTML, CSS and a little JavaScript. No build step: `public/` is the website.
+
+- `public/index.html`: all the words
+- `public/site.css`: the original styles
+- `public/built.css`, `public/built.js`: Things I've built, Things I've kept
+- `tools/add_demo.sh`: swaps in a new demo GIF. Check every scene for client details first
+- `tools/cut_medals.py`: cuts the medals out of the photos in `originals/`
+
+`originals/` holds the untouched photos, including colleagues' signatures. It is ignored by git and must not be published.
+
+To add an insight, a feature or a next step to the travel project, look for `ROOM TO GROW` in `index.html`.
+
+## See it on your computer
+
+    python3 -m http.server 8000 -d public
+
+Then open http://localhost:8000
+
+## Put it online (Cloudflare Pages)
+
+Build command: `exit 0`. Build output directory: `public`.
