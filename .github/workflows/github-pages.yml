@@ -1,0 +1,30 @@
+# Publishes a second copy of the site at https://snmtkd.github.io/sonam-site/
+# LinkedIn could not read the Cloudflare address, so this is the one to share there.
+name: GitHub address
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    # Does nothing until Settings > Pages > Source is set to "GitHub Actions"
+    if: github.event.repository.has_pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Point the share card at this address
+        run: sed -i 's#https://sonam-site\.sonamtkd\.workers\.dev/#https://snmtkd.github.io/sonam-site/#g' public/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v5
