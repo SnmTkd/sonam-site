@@ -1,0 +1,6 @@
+{
+  // Tells Cloudflare that the website is the public folder. The name must match the project name in Cloudflare.
+  "name": "sonam-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}

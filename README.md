@@ -18,6 +18,6 @@ To add an insight, a feature or a next step to the travel project, look for `ROO
 
 Then open http://localhost:8000
 
-## Put it online (Cloudflare Pages)
+## Put it online (Cloudflare)
 
-Build command: `exit 0`. Build output directory: `public`.
+Connect this repository in Cloudflare with the project name `sonam-site`. Leave the build command empty and use `npx wrangler deploy` as the deploy command. `wrangler.jsonc` points it at `public/`. Every push to `main` updates the site.
