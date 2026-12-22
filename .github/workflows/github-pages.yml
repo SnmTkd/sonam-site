@@ -13,8 +13,6 @@ concurrency:
   group: pages
 jobs:
   publish:
-    # Does nothing until Settings > Pages > Source is set to "GitHub Actions"
-    if: github.event.repository.has_pages
     runs-on: ubuntu-latest
     environment:
       name: github-pages
