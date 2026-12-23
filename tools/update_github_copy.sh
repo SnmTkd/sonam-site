@@ -8,5 +8,7 @@ cp -R "$here/public/." "$to/"
 touch "$to/.nojekyll"
 python3 - "$to/index.html" <<'P'
 import sys,pathlib
-p=pathlib.Path(sys.argv[1]);p.write_text(p.read_text().replace("https://sonam-site.sonamtkd.workers.dev/","https://snmtkd.github.io/"))
+p=pathlib.Path(sys.argv[1]);s=p.read_text().replace("https://sonamchoden.com/","https://snmtkd.github.io/")
+# search engines should treat sonamchoden.com as the main address
+p.write_text(s.replace('rel="canonical" href="https://snmtkd.github.io/"','rel="canonical" href="https://sonamchoden.com/"'))
 P
