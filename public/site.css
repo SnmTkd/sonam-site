@@ -245,6 +245,15 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .taste iframe{display:block;border:0}
 .taste p:not(.big){margin:12px 0 24px;max-width:30em}
 .taste .big{font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.05}
+.moods{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1.45fr repeat(4,minmax(0,1fr));gap:22px;align-items:center}
+.mood{display:block;position:relative;text-decoration:none;filter:drop-shadow(0 2px 1px #0003) drop-shadow(0 10px 14px #0002);transform:rotate(-1.6deg);transition:transform .25s ease}
+.moods li:nth-child(even) .mood{transform:rotate(1.8deg) translateY(12px)}.moods li:nth-child(3) .mood{transform:rotate(-1deg) translateY(-14px)}
+.mood .snip{display:block;aspect-ratio:3/4}.mood img{display:block}
+.mood .strip{position:absolute;left:-4px;bottom:16px;z-index:1;font-size:.92rem;font-weight:600}
+.moods li:nth-child(2) .strip{top:18px;bottom:auto}
+.moods li .mood:hover,.moods li .mood:focus-visible{transform:rotate(0) translateY(-4px)}
+@media (max-width:1000px){.moods{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}.moods li:first-child{grid-column:1/-1}.moods li:first-child .snip{aspect-ratio:5/4}}
+@media (min-width:641px) and (max-width:1000px){.moods{grid-template-columns:repeat(4,minmax(0,1fr))}.moods li:first-child .snip{aspect-ratio:2/1}.mood .strip{font-size:.84rem}}
 
 /* 07 contact */
 #contact{position:relative;background:var(--olive);padding:88px 0 290px}
