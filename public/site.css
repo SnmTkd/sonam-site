@@ -222,7 +222,7 @@ footer a{color:var(--butter)}
  .when span{display:inline}.when span::before{content:", "}
  #work,#experience,#contact{padding-block:72px}
  #contact{padding-bottom:230px}.a-cat{width:200px}.a-pink{right:220px;width:62px}
- .c-gym figcaption{margin-left:4%}
+ .c-gym figcaption{margin-left:14%}
  .a-face{margin-top:-90px}.a-sun{margin-top:-90px}
 }
 @media (max-width:640px){
