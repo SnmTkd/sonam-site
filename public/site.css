@@ -130,7 +130,7 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 /* 06 the person behind the work */
 #about{background:var(--paper);overflow:clip}
 .scrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;padding-block:112px 170px}
-.scrap h2{grid-column:1/8;grid-row:1;position:relative;z-index:2}
+.scrap .off{font:400 clamp(2.6rem,5.6vw,4.6rem)/.95 var(--serif);letter-spacing:-.015em;grid-column:1/8;grid-row:1;position:relative;z-index:2}
 .bio{grid-column:1/6;grid-row:2;font-size:1.25rem;line-height:1.5;padding-top:28px;max-width:24em}
 .scrap figcaption{margin:8px 0 0 10%}
 .c-cat{grid-column:8/13;grid-row:1/4;transform:rotate(2.5deg);margin-right:-3vw}
@@ -144,6 +144,27 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .c-flower{grid-column:2/7;grid-row:6;mix-blend-mode:multiply;margin-top:-6px;justify-self:center;width:82%}
 .c-dusk{grid-column:7/12;grid-row:6;transform:rotate(1.5deg);margin-top:14px;z-index:1}
 
+/* from Bhutan to Thailand */
+.about-head{padding-block:104px 48px}
+.roots{--in:calc(max(0px,(100vw - 1240px)/2) + max(24px,3vw));position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.from,.to{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:16px;align-content:start;padding-block:56px 84px}
+.from{background:#F7A928;padding-left:var(--in);padding-right:7vw}
+.to{background:#F4A3BE;padding-right:var(--in);padding-left:8vw;margin-left:-5vw;clip-path:polygon(5vw 0,100% 0,100% 100%,0 100%)}
+.roots h3{grid-column:1/-1;font:400 clamp(4rem,9.4vw,8.2rem)/.86 var(--serif);letter-spacing:-.03em}
+.roots h3 .strip{display:table;letter-spacing:0;font-size:1.15rem;font-weight:600;margin-bottom:14px;transform:rotate(-1.5deg)}
+.roots .hi{grid-column:1/-1;font-size:2.3rem;transform:rotate(-3deg);margin:14px 0 0 10%}
+.roots .pen{color:var(--ink)}.roots figcaption{margin:6px 0 0 8%}
+.b-nest{grid-column:1/7;margin-top:26px;transform:rotate(-1.5deg)}
+.b-temple{grid-column:1/4;margin-top:22px;transform:rotate(3deg);z-index:1}
+.b-chorten{grid-column:4/7;margin-top:22px;transform:rotate(-2deg)}
+.t-mic{grid-column:1/5;margin-top:26px;transform:rotate(2deg)}
+.t-grad{grid-column:5/7;margin-top:120px;transform:rotate(-4deg)}
+.t-dusk{grid-column:1/7;margin-top:18px;transform:rotate(1.5deg)}
+.joke{grid-column:1/-1;font:400 clamp(1.8rem,2.9vw,2.5rem)/1.12 var(--serif);margin-top:30px;text-wrap:balance}
+.hop{position:absolute;width:250px;left:calc(53% - 190px);top:26px;overflow:visible}
+.hop path{fill:none;stroke:var(--ink);stroke-width:3;stroke-dasharray:3 10;stroke-linecap:round}
+.hop .plane{fill:var(--paper);stroke-dasharray:none;stroke-linejoin:round}
+
 /* Sonam's own paintings */
 #paintings{background:var(--sky)}
 .wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;padding-block:72px 88px}
@@ -154,6 +175,8 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .paint-text p{font-size:1.25rem;font-weight:500;margin-top:12px}
 .a-garden{grid-column:7/12;grid-row:2;margin:30px 0 0 24px;transform:rotate(1.5deg)}
 .a-sun{grid-column:9/13;grid-row:3;margin-top:-150px;transform:rotate(-3deg);z-index:1}
+.a-eyes{grid-column:1/8;grid-row:4;margin-top:44px;transform:rotate(1.5deg)}
+.a-hills{grid-column:8/13;grid-row:4;margin:84px 0 0 -40px;transform:rotate(-2deg);z-index:1}
 .a-cat{position:absolute;right:max(3vw,calc(50vw - 600px));bottom:0;width:250px}
 .a-pink{position:absolute;right:max(260px,calc(50vw - 330px));bottom:34px;width:74px;transform:rotate(12deg)}
 .a-daisy{position:absolute;left:max(24px,3vw);bottom:-46px;width:64px;transform:rotate(-8deg)}
@@ -222,6 +245,7 @@ footer a{color:var(--butter)}
  .when span{display:inline}.when span::before{content:", "}
  #work,#experience,#contact{padding-block:72px}
  #contact{padding-bottom:230px}.a-cat{width:200px}.a-pink{right:220px;width:62px}
+ .roots{grid-template-columns:minmax(0,1fr)}.from{padding-right:var(--in);padding-bottom:110px}.to{margin:-5vw 0 0;padding-left:var(--in);padding-top:calc(5vw + 40px);clip-path:polygon(0 5vw,100% 0,100% 100%,0 100%)}.hop{display:none}
  .c-gym figcaption{margin-left:12%;font-size:1.4rem;white-space:nowrap}.c-pot{margin-top:190px}.c-rope{margin-top:0}
  .a-face{margin-top:-90px}.a-sun{margin-top:-90px}
 }
@@ -233,7 +257,7 @@ footer a{color:var(--butter)}
  .learn{grid-template-columns:minmax(0,1fr)}
  .nums{display:grid;gap:20px}.nums div{max-width:none}
  .scrap{grid-template-columns:repeat(6,minmax(0,1fr));column-gap:10px;padding-block:76px 84px}
- .scrap h2{grid-column:1/-1}.bio{grid-column:1/-1;padding:18px 0 22px;font-size:1.12rem}
+ .scrap .off{grid-column:1/-1}.bio{grid-column:1/-1;padding:18px 0 22px;font-size:1.12rem}
  .scrap>figure,.scrap>img{grid-row:auto;margin:0}
  .c-cat{grid-column:1/-1}.c-gym{grid-column:1/5;margin-top:-14px!important}.c-pot{grid-column:4/7;margin-top:-14px!important}
  .c-rope{grid-column:1/4;margin-top:-90px!important;align-self:start}.c-tea{grid-column:2/7;margin-top:6px!important}
@@ -241,6 +265,8 @@ footer a{color:var(--butter)}
  .pen{font-size:1.5rem}
  .contact dl div{grid-template-columns:4.8rem minmax(0,1fr)}.contact dd{font-size:1rem}
  .wall{padding-block:0 64px;column-gap:10px}.a-face{grid-column:1/12;grid-row:1;margin-top:-40px}.paint-text{grid-column:1/-1;grid-row:2;padding:32px 0 0}.a-garden{grid-column:1/12;grid-row:3;margin:24px 0 0}.a-sun{grid-column:5/13;grid-row:4;margin-top:-84px}
+ .about-head{padding-block:72px 34px}.a-eyes{grid-column:1/13;grid-row:5;margin-top:30px}.a-hills{grid-column:2/12;grid-row:6;margin:-24px 0 0}
+ .from,.to{column-gap:10px}.roots .hi{font-size:2rem}
  #learning{padding-bottom:116px}.a-daisy{bottom:-88px}.a-daisy.two{bottom:-76px}
  .c-gym figcaption{margin-left:0}
  .board{display:flex;flex-direction:column;gap:44px}.k1{width:82%}.k2{margin:0 -6px}.k2 figcaption{margin-left:0}
