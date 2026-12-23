@@ -6,6 +6,7 @@ Plain HTML, CSS and a little JavaScript. No build step: `public/` is the website
 - `public/site.css`: colours, type, cut-paper pieces and most sections
 - `public/built.css`, `public/built.js`: the two projects and what moves
 - `tools/add_demo.sh`: swaps in a new demo GIF. Check every scene for client details first
+- `tools/share_card.js`: redraws the picture shown when the link is shared
 - `tools/cut_medals.py`: cuts the medals out of the photos in `originals/`
 
 `originals/` holds the untouched photos, including colleagues' signatures. It is ignored by git and must not be published.
