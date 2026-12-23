@@ -1,0 +1,14 @@
+/* Cookie banner, in the same cut-paper style as the rest of the site */
+#cookies{position:fixed;z-index:25;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));width:min(430px,calc(100vw - 32px));max-height:calc(100vh - 90px);overflow:auto;padding:24px 26px 18px;background:var(--butter);color:var(--ink);clip-path:polygon(0 2%,38% 0,70% 1.6%,100% 0,99% 52%,100% 98%,62% 100%,30% 98.6%,1% 100%)}
+#cookies[hidden],#cookie-options[hidden],#cookies button[hidden]{display:none}
+#cookies:focus{outline:none}
+#cookies p{font-size:1rem;line-height:1.45}
+.cookie-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:14px}
+.cookie-buttons .btn{min-height:46px;padding:0 24px}
+#cookie-options{display:grid;gap:12px;margin-top:16px}
+#cookie-options label{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:.95rem;line-height:1.4}
+#cookie-options b{display:block}
+#cookie-options input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ink)}
+#cookie-open{border:0;background:none;padding:0 0 0 .6em;font:inherit;color:var(--butter);text-decoration:underline}
+@media (max-width:640px){#cookies{padding:20px 20px 12px}#cookies p{font-size:.95rem}}
+@media (min-width:1000px){#cookies{left:auto;right:24px;bottom:24px}}
