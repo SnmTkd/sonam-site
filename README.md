@@ -3,8 +3,8 @@
 Plain HTML, CSS and a little JavaScript. No build step: `public/` is the website.
 
 - `public/index.html`: all the words
-- `public/site.css`: the original styles
-- `public/built.css`, `public/built.js`: Things I've built, Things I've kept
+- `public/site.css`: colours, type, cut-paper pieces and most sections
+- `public/built.css`, `public/built.js`: the two projects and what moves
 - `tools/add_demo.sh`: swaps in a new demo GIF. Check every scene for client details first
 - `tools/cut_medals.py`: cuts the medals out of the photos in `originals/`
 
