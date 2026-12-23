@@ -74,6 +74,28 @@ h1 .name{font:600 clamp(1.3rem,2.1vw,1.75rem)/1.3 var(--sans);letter-spacing:0;t
 .peek-demo:hover{transform:rotate(1deg) translateY(-6px)}.peek-phone:hover{transform:rotate(3deg) translateY(-10px)}
 .me{position:absolute;left:4%;bottom:-6px;width:56%;transform:rotate(-2.5deg);pointer-events:none}
 
+/* Australia and New Zealand */
+#anz{background:var(--sage);padding:88px 0 80px}
+.anz{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.anz h2{font-size:clamp(2.7rem,5.6vw,4.9rem)}
+.facts3 a{text-underline-offset:4px}
+.anz .lead{font-size:1.16rem;font-weight:500;margin-top:22px;max-width:33em}
+.grew{display:flex;gap:20px 44px;margin-top:30px}
+.grew div{display:flex;flex-direction:column-reverse;justify-content:flex-end;max-width:14rem}
+.grew dd{font:400 clamp(3.6rem,7vw,6rem)/.9 var(--serif);letter-spacing:-.03em}
+.grew dt{margin-top:8px;font-weight:500;line-height:1.35}
+.basis{margin-top:16px;font-size:.95rem}
+.anz-fig .strip{transform:rotate(-1.5deg)}
+.anz-pic{display:block;width:100%;height:auto;margin-top:4px;overflow:visible}
+.anz-pic .b1{fill:var(--paper)}.anz-pic .b2{fill:var(--tomato)}
+.anz-pic .base{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.anz-pic .edge{fill:#fff;stroke:#fff;stroke-width:13;stroke-linejoin:round;filter:drop-shadow(0 3px 3px #0003)}
+.anz-pic .fur,.anz-pic .smile,.anz-pic .claw{fill:none;stroke:#5E3A24;stroke-width:4;stroke-linecap:round}
+.anz-pic .smile,.anz-pic .claw{stroke:var(--ink);stroke-width:3.5}
+.anz-pic .hey{font:400 44px var(--hand);fill:var(--ink)}
+.anz-pic .pct{font:400 84px var(--serif);letter-spacing:-.03em;text-anchor:middle}
+.anz-pic .lab{font:600 21px var(--sans);text-anchor:middle}
+
 /* 03 case studies */
 #work{background:var(--butter);padding:96px 0 104px}
 .work-head{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 56px;align-items:end}
@@ -153,6 +175,13 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .hop{display:block;width:clamp(96px,11vw,150px);overflow:visible;margin:0 0 0 14px}
 .hop path{fill:none;stroke:var(--ink);stroke-width:5;stroke-dasharray:3 14;stroke-linecap:round}
 .hop .plane{fill:var(--paper);stroke-width:4;stroke-dasharray:none;stroke-linejoin:round}
+.th{display:flex}
+.th i{font:600 .82rem/1 var(--sans);text-align:center;padding:.5em .75em .6em;margin-right:-1px;clip-path:polygon(4% 5%,97% 0,100% 95%,0 100%)}
+.th b{display:block;font:700 clamp(1.6rem,2.7vw,2.2rem)/1.5 Mali,sans-serif}
+.th i:nth-child(1){background:var(--paper);color:var(--crimson);transform:rotate(-3deg)}
+.th i:nth-child(2){background:var(--ink);color:#fff;transform:rotate(2deg)}
+.th i:nth-child(3){background:var(--butter);color:var(--ink);transform:rotate(-2deg) translateY(2px)}
+.th i:nth-child(4){background:var(--crimson);color:#fff;transform:rotate(3deg)}
 .roots .pen{color:var(--ink)}.roots figcaption{margin:4px 0 0 8%;white-space:nowrap}
 .roots .pics{margin-top:18px}
 .b-nest{--a:1.038;transform:rotate(-1.5deg)}.b-temple{--a:.717;transform:rotate(2deg)}.b-chorten{--a:.548;transform:rotate(-1.5deg)}
@@ -246,6 +275,7 @@ footer a{color:var(--butter)}
  .ladder>li{grid-template-columns:minmax(0,1fr)}
  .when span{display:inline}.when span::before{content:", "}
  #work,#experience,#contact{padding-block:72px}
+ #anz{padding-block:64px}.anz{column-gap:28px}.grew{column-gap:24px}
  #contact{padding-bottom:230px}.a-cat{width:200px}.a-pink{right:220px;width:62px}
 }
 @media (max-width:640px){
@@ -259,6 +289,7 @@ footer a{color:var(--butter)}
  .pen{font-size:1.5rem}
  .contact dl div{grid-template-columns:4.8rem minmax(0,1fr)}.contact dd{font-size:1rem}
  .wall{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:18px 12px;padding-block:44px}.paint-text{grid-column:1/-1}.a-face{width:100%}.wall .pics{flex-wrap:wrap;gap:12px}.wall .pics img{flex-basis:36%}
+ .anz{grid-template-columns:minmax(0,1fr)}
  .about-head{padding-block:64px 28px}.pics{gap:12px}
  .roots{grid-template-columns:minmax(0,1fr)}.from{padding-right:var(--in);padding-bottom:calc(5vw + 34px)}.to{margin:-5vw 0 0;padding-left:var(--in);padding-top:calc(5vw + 30px);clip-path:polygon(0 5vw,100% 0,100% 100%,0 100%)}
  #learning{padding-bottom:116px}.a-daisy{bottom:-88px}.a-daisy.two{bottom:-76px}
