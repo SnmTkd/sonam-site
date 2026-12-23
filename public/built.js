@@ -56,7 +56,6 @@ $('#yes').onclick = () => decide(true); $('#no').onclick = () => decide(false);
 function run() {
   const go = seen && !paused && !calm.matches; cancelAnimationFrame(raf); last = 0;
   if (go) { if (!leg && !at && !rest) { light(0); rest = 700; } raf = requestAnimationFrame(step); }
-  if (calm.matches) { light(-1); hideDots(); }
   toggle.hidden = calm.matches;
 }
 drawLine();
@@ -64,7 +63,7 @@ new ResizeObserver(() => { drawLine(); at = 0; }).observe(flow);
 document.fonts?.ready.then(drawLine);
 watch(flow, on => { seen = on; run(); }, { threshold: .15 });
 toggle.onclick = () => { paused = !paused; toggle.textContent = paused ? 'Play animation' : 'Pause animation'; run(); };
-calm.addEventListener('change', run);
+calm.addEventListener('change', () => { if (calm.matches) { light(-1); hideDots(); } run(); });
 
 // ----- The trip: the phone follows the moment you are reading; on a small screen, the card you swipe to -----
 const list = $('.moments'), choices = $$('.moments button'), shots = $$('.screen img'), small = matchMedia('(max-width:640px)');
