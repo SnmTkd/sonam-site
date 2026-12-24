@@ -213,10 +213,11 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .from .pics{max-width:450px}
 
 /* off the clock: equal tiles in labelled groups */
-.scrap{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:26px 16px;padding-block:60px 64px}
-.off-text{grid-column:1/7}.off{font:400 clamp(2.6rem,5.2vw,4.2rem)/.95 var(--serif);letter-spacing:-.015em}
+.scrap{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:26px 16px;padding-block:60px 64px}
+.off-text{grid-column:1/4;grid-row:1;align-self:center;padding-right:clamp(0px,2vw,28px)}.off{font:400 clamp(2.6rem,5.2vw,4.2rem)/.95 var(--serif);letter-spacing:-.015em}
 .bio{font-size:1.06rem;margin-top:10px}
-.set{grid-row:2}.n1{grid-column:span 1}.n2{grid-column:span 2}.n3{grid-column:span 3}
+.pack{grid-column:4/-1;grid-row:1}.trio{display:grid;grid-template-columns:3fr 4fr 3fr;gap:16px;align-items:center}.trio .snip{aspect-ratio:1}.trio .hill .snip{aspect-ratio:4/3}.trio>:nth-child(odd){transform:rotate(-2deg)}.trio>.hill{transform:rotate(1.5deg)}
+.set{grid-row:2}.n2{grid-column:span 2}.n3{grid-column:span 3}
 .tiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:16px}
 .tiles .snip{aspect-ratio:1}.tiles>:nth-child(odd){transform:rotate(-2deg)}.tiles>:nth-child(even){transform:rotate(2deg)}
 .scrap figcaption{margin:8px 0 0 6px;white-space:nowrap}
@@ -270,8 +271,9 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 @media (max-width:1000px){.moods{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}.moods li:first-child{grid-column:1/-1}.moods li:first-child .snip{aspect-ratio:5/4}}
 @media (min-width:641px) and (max-width:1000px){.moods{grid-template-columns:repeat(4,minmax(0,1fr))}.moods li:first-child .snip{aspect-ratio:2/1}.mood .strip{font-size:.84rem}}
 
-/* on a phone the ceramics label fills the gap beside the two pots */
-@media (max-width:640px){.scrap>.pots{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;align-items:center}.pots figcaption{margin:0;justify-self:center}}
+/* on a phone the big dog photo goes full width, and labels fill the gap beside each pair */
+@media (max-width:640px){.off-text{grid-row:auto;padding:0}.scrap>.pack{grid-column:1/-1;grid-row:auto}.pack figcaption{white-space:normal}.trio{grid-template-columns:1fr 1fr;gap:12px}.trio .hill{grid-column:1/-1;order:-1}
+ .scrap>.duo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;align-items:center}.duo figcaption{margin:0;justify-self:center}.scrap>.flip{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.flip figcaption{order:-1}}
 
 /* 07 contact */
 #contact{position:relative;background:var(--olive);padding:88px 0 290px}
