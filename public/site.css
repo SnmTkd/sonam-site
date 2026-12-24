@@ -196,6 +196,7 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .also h3{font:400 clamp(2rem,3vw,2.7rem)/.95 var(--serif);max-width:3.7em}
 .also ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:26px 22px}
 .also .lv{margin-top:14px;font-size:.95rem;max-width:12.5em}.also .lv b{display:block}
+.also a{color:var(--butter);text-underline-offset:4px}
 .tl{display:flex;width:max-content}
 .tl i{font:600 .78rem/1 var(--sans);text-align:center;padding:.4em .8em .6em;margin-right:-1px;clip-path:polygon(4% 5%,97% 0,100% 95%,0 100%);display:grid;align-content:center;min-height:74px;box-sizing:border-box}
 .tl b{display:block;font:700 1.75rem/1.5 "Baloo 2",sans-serif}.tl.in-ja b{font:700 1.55rem/1.7 "Zen Maru Gothic",sans-serif}.tl.in-en b{font:400 2.5rem/1 var(--serif)}

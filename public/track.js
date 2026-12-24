@@ -17,7 +17,7 @@
     if (href.includes('linkedin.com')) return send('contact_click', { method: 'linkedin', place: place(el) });
     const action = PROJECT[el.id] || (el.id === 'demo-play' ? `demo ${el.textContent.trim().toLowerCase()}` : el.closest('.scenes') ? 'demo step' : el.dataset.shot && `trip ${el.dataset.shot}`);
     if (action) return send('project_use', { action });
-    if (el.matches('a.btn, a.link, a.mood, a.peek-demo, a.peek-phone, a[href="#anz"], a[href="#kept"]')) {
+    if (el.matches('a.btn, a.link, a.mood, .also a, a.peek-demo, a.peek-phone, a[href="#anz"], a[href="#kept"]')) {
       const label = (el.getAttribute('aria-label') || el.textContent).replace(/\(opens in a new tab\)/, '').trim().slice(0, 90);
       send('cta_click', { label, place: place(el) });
     }
