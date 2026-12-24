@@ -189,6 +189,22 @@ details li{padding:8px 0;color:#e3ded3;max-width:46em}details li b{color:var(--c
 .th i:nth-child(2){background:var(--ink);color:#fff;transform:rotate(2deg)}
 .th i:nth-child(3){background:var(--butter);color:var(--ink);transform:rotate(-2deg) translateY(2px)}
 .th i:nth-child(4){background:var(--crimson);color:#fff;transform:rotate(3deg)}
+.lv{font-size:1rem;line-height:1.35;font-weight:500}.lv b{font-weight:700;margin-right:.35em}.roots .lv{margin-top:10px}
+/* the other four greetings carry on from Bhutan and Thailand */
+.also{background:var(--ink);color:var(--cream);padding-block:40px 44px}
+.also .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px clamp(28px,4vw,60px);align-items:center}
+.also h3{font:400 clamp(2rem,3vw,2.7rem)/.95 var(--serif);max-width:3.7em}
+.also ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:26px 22px}
+.also .lv{margin-top:14px;font-size:.95rem;max-width:12.5em}.also .lv b{display:block}
+.tl{display:flex;width:max-content}
+.tl i{font:600 .78rem/1 var(--sans);text-align:center;padding:.4em .8em .6em;margin-right:-1px;clip-path:polygon(4% 5%,97% 0,100% 95%,0 100%);display:grid;align-content:center;min-height:74px;box-sizing:border-box}
+.tl b{display:block;font:700 1.75rem/1.5 "Baloo 2",sans-serif}.tl.in-ja b{font:700 1.55rem/1.7 "Zen Maru Gothic",sans-serif}.tl.in-en b{font:400 2.5rem/1 var(--serif)}
+.tl i:nth-child(1){background:var(--crimson);color:#fff;transform:rotate(-3deg)}.tl i:nth-child(2){background:var(--paper);color:var(--ink);transform:rotate(2deg)}.tl i:nth-child(3){background:var(--butter);color:var(--ink);transform:rotate(-2deg) translateY(2px)}
+.tl.in-hi i:nth-child(1){background:var(--sage);color:var(--ink)}.tl.in-hi i:nth-child(3){background:var(--sky)}
+.tl.in-ne i:nth-child(1){background:var(--sky);color:var(--ink)}.tl.in-ne i:nth-child(3){background:#F4A3BE}
+.tl.in-ja i:nth-child(1){background:var(--paper);color:var(--crimson)}.tl.in-ja i:nth-child(2){background:var(--crimson);color:#fff}
+@media (max-width:1000px){.also .wrap{grid-template-columns:minmax(0,1fr)}.also h3{max-width:none}}
+@media (max-width:760px){.also ul{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch}.tl i{padding-inline:.62em;min-height:66px}.tl b{font-size:1.45rem}.tl.in-ja b{font-size:1.2rem}.tl.in-en b{font-size:2.1rem}}
 .roots .pen{color:var(--ink)}.roots figcaption{margin:4px 0 0 8%;white-space:nowrap}
 .roots .pics{margin-top:18px}
 .b-nest{--a:1.038;transform:rotate(-1.5deg)}.b-temple{--a:.717;transform:rotate(2deg)}.b-chorten{--a:.548;transform:rotate(-1.5deg)}
