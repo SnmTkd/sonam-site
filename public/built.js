@@ -87,7 +87,7 @@ list.addEventListener('scroll', () => {
 shots.forEach(i => { if (!i.classList.contains('on')) i.setAttribute('aria-hidden', 'true'); });
 
 // ----- Navigation: mark the section on screen -----
-const links = $$('.top li a'), at_ = { home: 'home', projects: 'projects', work: 'projects', experience: 'experience', learning: 'experience', about: 'about', contact: 'contact' };
+const links = $$('.top li a'), at_ = { home: 'home', short: 'home', basics: 'experience', anz: 'experience', work: 'experience', experience: 'experience', projects: 'projects', learning: 'projects', about: 'about', contact: 'contact' };
 Object.keys(at_).forEach(id => watch($('#' + id), on => { if (on) links.forEach(a => a.hash === '#' + at_[id] ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }, { rootMargin: '-40% 0px -59% 0px' }));
 
 // ----- Felt-tip lines behind the medals -----

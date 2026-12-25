@@ -83,6 +83,11 @@ h1 .name{font:600 clamp(1.3rem,2.1vw,1.75rem)/1.3 var(--sans);letter-spacing:0;t
 .gist-big{font:400 clamp(1.9rem,2.7vw,2.4rem)/1.02 var(--serif);margin:12px 0 10px}
 .gist-big b{font-weight:400;font-size:1.7em;line-height:.9;color:var(--butter);display:block}.gist-big span{font:600 1.06rem/1.35 var(--sans);display:block;margin-top:6px}
 .gist .link{margin-top:auto;color:inherit}.gist .link::after{content:"";position:absolute;inset:0}
+/* the basics */
+#basics{padding:64px 0 76px}
+.craft-head{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}.craft-head h2{font:400 clamp(2.2rem,3.6vw,3.1rem)/1 var(--serif);letter-spacing:-.015em}.craft-head p{font-size:1.16rem;font-weight:500}
+.craft{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.craft li{border-top:4px solid var(--ink);padding-top:14px}.craft h3{font:400 2.1rem/1 var(--serif)}.craft p{margin-top:10px;font-size:1rem;line-height:1.45}
 #anz{background:var(--sage);padding:88px 0 80px}
 .anz{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px 56px;align-items:center}
 .anz h2{font-size:clamp(2.7rem,5.6vw,4.9rem)}
@@ -347,3 +352,4 @@ footer a{color:var(--butter)}
 @media (min-width:641px) and (max-width:780px),(max-width:379px){.hop{display:none}}
 @media (max-width:359px){.dz{font-size:1.6rem}.scrap figcaption{font-size:1.2rem}}
 @media (max-width:860px){#short{padding-top:40px}.gist{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px}.gist li{padding:24px 24px 18px}.gist .link{margin-top:8px}}
+@media (max-width:860px){#basics{padding:44px 0 52px}.craft{grid-template-columns:minmax(0,1fr);gap:0;margin-top:20px}.craft li{display:grid;grid-template-columns:6.4rem minmax(0,1fr);gap:12px;align-items:baseline;border-top-width:2px;padding:12px 0}.craft h3{font-size:1.75rem}.craft p{margin:0}}
