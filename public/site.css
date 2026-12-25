@@ -60,13 +60,11 @@ h2{font:400 clamp(2.9rem,7vw,5.8rem)/.94 var(--serif);letter-spacing:-.015em;tex
 /* 01 introduction */
 #home{background:var(--olive);overflow:clip}
 .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:44px 48px}
-h1{font:400 clamp(2.8rem,5.5vw,5rem)/1 var(--serif);letter-spacing:-.015em}
+h1{font:400 clamp(2.8rem,5.5vw,4.2rem)/1 var(--serif);letter-spacing:-.015em}
 h1 .line{display:block;white-space:nowrap}
 h1 .name{font:600 clamp(1.3rem,2.1vw,1.75rem)/1.3 var(--sans);letter-spacing:0;transform:rotate(-1.6deg);margin-bottom:20px}
 .hero-text>p{margin-top:22px;font-size:1.16rem;font-weight:500;line-height:1.5;max-width:35em}
-.facts3{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:24px}
-.facts3 b{font-weight:800}
-.facts3 li:nth-child(1){transform:rotate(-1deg)}.facts3 li:nth-child(2){transform:rotate(.8deg)}.facts3 li:nth-child(3){transform:rotate(-.6deg)}
+.hero-text>.now{margin-top:22px}.now .strip{font-size:1.06rem;transform:rotate(-.8deg)}.now b{font-weight:800}.now .strip{color:var(--ink)}.now .strip::before{background:var(--paper)}.nb{white-space:nowrap}
 .spread{position:relative;height:500px}
 .peek-demo,.peek-phone{position:absolute;display:block;transition:transform .3s}
 .peek-demo{right:-40px;top:20px;width:86%;transform:rotate(3deg);border:3px solid var(--ink);border-radius:10px;overflow:hidden}
@@ -75,10 +73,19 @@ h1 .name{font:600 clamp(1.3rem,2.1vw,1.75rem)/1.3 var(--sans);letter-spacing:0;t
 .me{position:absolute;left:4%;bottom:-6px;width:56%;transform:rotate(-2.5deg);pointer-events:none}
 
 /* Australia and New Zealand */
+/* the short version */
+#short{padding:52px 0 8px}
+#short h2{font:400 clamp(2.2rem,3.6vw,3.1rem)/1 var(--serif);letter-spacing:-.015em}
+.gist{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gist li{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:28px 28px 26px;background:var(--butter);clip-path:polygon(0 3%,46% 0,100% 2%,98.5% 54%,100% 98%,58% 100%,1% 97%)}
+.gist li:nth-child(2){background:var(--ink);color:var(--cream);clip-path:polygon(1% 0,54% 3%,100% 0,99% 50%,100% 97%,48% 100%,0 98%)}.gist li:nth-child(3){background:var(--sky);clip-path:polygon(0 0,60% 2%,99% 0,100% 98%,52% 97%,2% 100%)}
+.gist h3{font:600 1rem/1.3 var(--sans)}
+.gist-big{font:400 clamp(1.9rem,2.7vw,2.4rem)/1.02 var(--serif);margin:12px 0 10px}
+.gist-big b{font-weight:400;font-size:1.7em;line-height:.9;color:var(--butter);display:block}.gist-big span{font:600 1.06rem/1.35 var(--sans);display:block;margin-top:6px}
+.gist .link{margin-top:auto;color:inherit}.gist .link::after{content:"";position:absolute;inset:0}
 #anz{background:var(--sage);padding:88px 0 80px}
 .anz{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px 56px;align-items:center}
 .anz h2{font-size:clamp(2.7rem,5.6vw,4.9rem)}
-.facts3 a{text-underline-offset:4px}
 .anz .lead{font-size:1.16rem;font-weight:500;margin-top:22px;max-width:33em}
 .grew{display:flex;gap:20px 44px;margin-top:30px}
 .grew div{display:flex;flex-direction:column-reverse;justify-content:flex-end;max-width:14rem}
@@ -317,7 +324,7 @@ footer a{color:var(--butter)}
 @media (max-width:640px){
  .top nav{padding:0 14px;gap:8px}.top ul{gap:12px;flex:1;justify-content:space-between}.top a{font-size:.84rem;min-height:48px}.top .cv{padding:0 10px}
  .hero-text>p{font-size:1.06rem;margin-top:16px}
- .facts3{margin-top:18px}.facts3 .strip{font-size:.95rem}
+
  .row{margin-top:20px;gap:4px 22px}
  .learn{grid-template-columns:minmax(0,1fr)}
  .nums{display:grid;gap:20px}.nums div{max-width:none}
@@ -339,3 +346,4 @@ footer a{color:var(--butter)}
 @media (max-width:860px){.roots figcaption,.scrap figcaption{font-size:1.25rem;margin-left:0}.roots .pics{gap:10px}}
 @media (min-width:641px) and (max-width:780px),(max-width:379px){.hop{display:none}}
 @media (max-width:359px){.dz{font-size:1.6rem}.scrap figcaption{font-size:1.2rem}}
+@media (max-width:860px){#short{padding-top:40px}.gist{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px}.gist li{padding:24px 24px 18px}.gist .link{margin-top:8px}}
